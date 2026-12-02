@@ -153,6 +153,14 @@ sent by the endpoint.
 
 </dropdown>
 
+### api
+
+<dropdown title="Exported fields">
+
+{{fields "api"}}
+
+</dropdown>
+
 ### file
 
 <dropdown title="Exported fields">
@@ -231,3 +239,15 @@ Metrics documents contain performance information about the endpoint executable 
 {{fields "policy"}}
 
 </dropdown>
+
+## Match values in any case
+
+Elastic Defend stores values in the case that the endpoint reports, and matches on keyword fields are case-sensitive. For example, a KQL query or an exception condition on `process.name` that matches `cmd.exe` doesn't match `CMD.EXE`. To match a value in any case, use the field's `.caseless` version with a lowercase value, such as `process.name.caseless`. A `.caseless` field stores the value in lowercase. The exported fields tables list only the original field.
+
+These fields have a `.caseless` version in the data streams that include them:
+
+* `process.name`, `process.executable`, `process.command_line`, and `process.working_directory`
+* The same four fields under `process.parent`, `process.group_leader`, `process.session_leader`, `process.entry_leader`, `Target.process`, and `Target.process.parent`
+* `process.previous.executable`
+* `file.path` and `file.target_path`, also under `threat.indicator` and `threat.enrichments.indicator`
+* `host.os.name` and `host.os.full`
