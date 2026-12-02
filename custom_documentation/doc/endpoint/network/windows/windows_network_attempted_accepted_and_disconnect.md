@@ -13,15 +13,6 @@ not each datagram. TCP disconnects use `disconnect_received`.
 the tracked UDP flow. It means tracking ended, not that a disconnect packet
 was received or the remote socket closed.
 
-UDP collection and forwarding are disabled by default. Collection can be
-enabled by either production policy or diagnostic configuration. Forwarding
-UDP events to Elasticsearch requires both Windows policy switches
-`events.network` and `events.udp_send_to_es` to remain enabled. When UDP
-collection is turned off, existing tracked flows are ended and their final
-events can still be forwarded if both output switches remain enabled.
-Turning off production UDP collection does not stop collection while it
-remains enabled by diagnostic configuration.
-
 | Field |
 |---|
 | @timestamp |
