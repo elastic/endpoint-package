@@ -90,6 +90,8 @@ For additional insight into Elastic Defend’s data collection and events captur
 
 For system requirements information, [refer to our documentation](https://www.elastic.co/docs/solutions/security/configure-elastic-defend/elastic-defend-requirements).
 
+Starting with Elastic Agent 9.6.1, you can use Elastic Defend with Elastic Agent in FIPS mode. To learn which cryptographic module Elastic Defend uses on each operating system and which limitations apply, refer to [FIPS mode for Ingest tools](https://www.elastic.co/docs/deploy-manage/security/fips-ingest#fips-elastic-defend).
+
 ### Installation
 
 To install Elastic Defend, follow these steps: 
