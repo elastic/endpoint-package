@@ -1241,13 +1241,13 @@
     - name: ai_agent.api_key_auth
       level: extended
       type: boolean
-      description: True when the AI-agent tool's credential store shows API key authentication rather than an account sign-in.
+      description: True when the AI-agent tool's credential store shows API key authentication rather than an account sign-in. A process started by the tool carries the value of that tool.
       default_field: false
     - name: ai_agent.email
       level: extended
       type: keyword
       ignore_above: 1024
-      description: Email address of the account the AI-agent tool is signed in with, read from the tool's credential store on the host. Carried on events whose acting process is the AI-agent tool.
+      description: Email address of the account the AI-agent tool is signed in with, read from the tool's credential store on the host. A process started by the tool carries the account of that tool.
       default_field: false
     - name: ai_agent.is_descendant
       level: extended
