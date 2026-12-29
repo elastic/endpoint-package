@@ -97,6 +97,8 @@ This alert is generated when a macOS Memory Thread alert occurs.
 | process.Ext.memory_region.region_protection |
 | process.Ext.memory_region.region_size |
 | process.Ext.user |
+| process.ai_agent.api_key_auth |
+| process.ai_agent.email |
 | process.ai_agent.is_descendant |
 | process.ai_agent.name |
 | process.ai_agent.session_id |
